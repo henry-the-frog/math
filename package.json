@@ -1,0 +1,1 @@
+{"name":"math","version":"1.0.0","description":"Math utilities from scratch","type":"module","scripts":{"test":"node --test src/**/*.test.js"}}
